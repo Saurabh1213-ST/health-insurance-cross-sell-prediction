@@ -1,4 +1,4 @@
-# Health Insurance Cross-Sell Prediction – SQL Analysis
+# Health Insurance Cross-Sell Prediction – Sql Analysis
 
 This project is based on the **Health Insurance Cross-Sell Prediction** dataset, originally available on Kaggle. The goal is to analyze customer data to identify those likely to be interested in vehicle insurance.
 
